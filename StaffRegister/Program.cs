@@ -14,7 +14,7 @@ internal class Program
 
         var count = 0;
         var running = true;
-
+        
         while (running)
         {
             Console.WriteLine();
