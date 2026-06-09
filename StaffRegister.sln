@@ -1,6 +1,6 @@
 ﻿
 Microsoft Visual Studio Solution File, Format Version 12.00
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "emp-reg", "emp-reg\emp-reg.csproj", "{CA4A1A70-BF16-4500-B7F1-44B1AFF2D6F7}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "StaffRegister", "StaffRegister\StaffRegister.csproj", "{CA4A1A70-BF16-4500-B7F1-44B1AFF2D6F7}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution

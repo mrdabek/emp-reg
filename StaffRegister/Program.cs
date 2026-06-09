@@ -1,19 +1,19 @@
-﻿namespace emp_reg;
+﻿namespace StaffRegister;
 
-class Employee
+internal class Employee
 {
     public string Name;
     public int Salary;
 }
 
-class Program
+internal class Program
 {
-    static void Main(string[] args)
+    private static void Main(string[] args)
     {
-        Employee[] employees = new Employee[10];
+        var employees = new Employee[10];
 
-        int count = 0;
-        bool running = true;
+        var count = 0;
+        var running = true;
 
         while (running)
         {
@@ -23,7 +23,7 @@ class Program
             Console.WriteLine("3. Exit");
 
             Console.Write("Choose option: ");
-            string choice = Console.ReadLine();
+            var choice = Console.ReadLine();
 
             if (choice == "1")
             {
@@ -42,10 +42,7 @@ class Program
                 Console.WriteLine();
                 Console.WriteLine("Employee Register");
 
-                for (int i = 0; i < count; i++)
-                {
-                    Console.WriteLine(employees[i].Name + " " + employees[i].Salary);
-                }
+                for (var i = 0; i < count; i++) Console.WriteLine(employees[i].Name + " " + employees[i].Salary);
             }
             else if (choice == "3")
             {
